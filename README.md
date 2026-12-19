@@ -1,4 +1,4 @@
-# Expenses Tracker
+# Expenses Tracker by Anvob
 
 A personal expense tracker for Android and iOS: your finances stay on your device, no accounts, no ads.
 
