@@ -1,8 +1,8 @@
-# Expenses Tracker — Privacy Policy
+# Expenses Tracker by Anvob — Privacy Policy
 
 Effective: December 19, 2026
 
-Expenses Tracker ("the app") is a personal expense tracker for Android, iOS and desktop, developed by an individual
+Expenses Tracker by Anvob ("the app") is a personal expense tracker for Android, iOS and desktop, developed by an individual
 developer ("we"). This policy explains what the app does with your data. In short: your finances stay on your device,
 we have no servers and no accounts, and we never see your transactions.
 
