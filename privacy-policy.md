@@ -1,6 +1,6 @@
 # Expenses Tracker by Anvob — Privacy Policy
 
-Effective: December 19, 2026
+Effective: December 25, 2026
 
 Expenses Tracker by Anvob ("the app") is a personal expense tracker for Android, iOS and desktop, developed by an individual
 developer ("we"). This policy explains what the app does with your data. In short: your finances stay on your device,
@@ -28,9 +28,9 @@ at any time in the app or in Android's notification access settings.
 
 ## Data that leaves your device
 
-- **Exchange rates.** The app downloads public currency rates from the jsDelivr CDN (the open-source
-  "currency-api" dataset). The request contains only the currency and date; like any web request, it reveals your IP
-  address to the CDN.
+- **Exchange rates.** The app downloads public currency rates (the open-source "currency-api" dataset) from the jsDelivr
+  CDN or, if it does not answer, from a fallback address on Cloudflare Pages (`currency-api.pages.dev`). The request
+  contains only the currency and date; like any web request, it reveals your IP address to the server.
 - **Sync (optional).** If you connect sync, the app stores your budget in **your own Dropbox account**, in the app's
   folder. The data is encrypted on your device with the budget password you choose (AES-256 with HMAC-SHA256) before it
   is uploaded; Dropbox and we cannot read it. Dropbox's own privacy policy applies to your Dropbox account. You can
@@ -43,7 +43,7 @@ at any time in the app or in Android's notification access settings.
   Analytics (Google) receives which screens and features are used, as kinds and flags only (for example "an expense was
   saved"), never amounts, names or notes. The advertising ID is not collected and ad personalization is off.
 
-Nothing is sent in the app's demo mode.
+In the app's demo mode only exchange rates are downloaded; no reports or statistics are sent and sync is off.
 
 ## What we do not do
 
